@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⨀G BΞNNY BᾱLξΠCiAGA BLᾱuΠCØ™️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              display: ['Orbitron', 'sans-serif'],
+            },
+            colors: {
+              'brand-dark': '#0a0f1f',
+              'brand-light': '#f0f4ff',
+              'brand-blue': '#3b82f6',
+              'brand-cyan': '#22d3ee',
+              'brand-card': '#1e293b',
+            },
+            animation: {
+              'neon-flash': 'neon-flash 3s linear infinite alternate',
+            },
+            keyframes: {
+              'neon-flash': {
+                'from': {
+                  boxShadow: '0 0 5px #fff, 0 0 10px #fff, 0 0 20px #22d3ee, 0 0 30px #22d3ee, 0 0 40px #22d3ee',
+                  transform: 'scale(1.0)'
+                },
+                'to': {
+                  boxShadow: '0 0 5px #fff, 0 0 10px #f472b6, 0 0 20px #f472b6, 0 0 30px #d946ef, 0 0 40px #d946ef',
+                  transform: 'scale(1.02)'
+                }
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.15.0",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.541.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.8.2"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-dark text-brand-light">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
